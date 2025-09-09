@@ -1,7 +1,7 @@
 {
-  "name": "testing",
+  "name": "testing-with-jest",
   "version": "1.0.0",
-  "description": "",
+  "description": "Implementing simple syntax for unit testing using Jest",
   "license": "ISC",
   "author": "dahcrown",
   "type": "commonjs",
